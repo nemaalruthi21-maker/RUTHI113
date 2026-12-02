@@ -3,246 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruthi's Aesthetic Hub</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Nema Al Ruthi | Personal Portfolio</title>
     <style>
         * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
         }
         body {
-            background-color: #f4f6f9;
-            color: #333;
-            padding: 40px 20px;
-            display: flex;
-            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf6f5;
+            color: #2b2124;
+            line-height: 1.6;
+            padding: 30px 15px;
         }
         .container {
-            width: 100%;
-            max-width: 850px;
-            display: flex;
-            flex-direction: column;
-            gap: 30px;
+            max-width: 780px;
+            margin: 0 auto;
         }
-        header {
-            text-align: center;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 40px 20px;
-            border-radius: 20px;
-            box-shadow: 0 10px 25px rgba(118, 75, 162, 0.2);
+        .hero {
+            background: linear-gradient(135deg, #5c162e, #8a2446);
+            color: #ffffff;
+            padding: 35px 30px;
+            border-radius: 18px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 25px rgba(92, 22, 46, 0.15);
         }
-        header h1 {
-            font-size: 28px;
-            font-weight: 600;
-            margin-bottom: 8px;
+        .hero h1 {
+            font-size: 30px;
+            margin-bottom: 6px;
         }
-        header p {
-            font-size: 14px;
-            opacity: 0.9;
+        .hero p {
+            color: #f8e7ec;
+            font-size: 15px;
         }
         .card {
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 20px;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 22px;
+            border: 1px solid #ece2e5;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
         }
-        h2 {
+        .card h2 {
+            color: #5c162e;
             font-size: 20px;
-            color: #2d3748;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #edf2f7;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #f3e5e9;
+            padding-bottom: 6px;
         }
-
-        /* Attractive Table Styling */
-        .table-wrapper {
-            overflow-x: auto;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-            border-radius: 12px;
-            overflow: hidden;
-        }
-        thead {
-            background-color: #667eea;
-            color: #ffffff;
-        }
-        th, td {
-            padding: 15px 18px;
-            font-size: 14px;
-        }
-        tbody tr {
-            border-bottom: 1px solid #edf2f7;
-            transition: background-color 0.2s ease;
-        }
-        tbody tr:nth-child(even) {
-            background-color: #f8fafc;
-        }
-        tbody tr:hover {
-            background-color: #eef2ff;
-        }
-        .badge {
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: 500;
-        }
-        .badge-done {
-            background-color: #def7ec;
-            color: #03543f;
-        }
-        .badge-progress {
-            background-color: #fef3c7;
-            color: #92400e;
-        }
-
-        /* Attractive Lists Grid */
-        .lists-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-        }
-        ul, ol {
+        .info-list {
             list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
         }
-        ul li {
-            background: #f8fafc;
-            padding: 12px 16px;
-            border-radius: 12px;
-            font-size: 14px;
-            border-left: 4px solid #667eea;
-            transition: transform 0.2s ease;
-        }
-        ul li:hover {
-            transform: translateX(5px);
-        }
-        ol {
-            counter-reset: custom-counter;
-        }
-        ol li {
-            counter-increment: custom-counter;
-            background: #f8fafc;
-            padding: 12px 16px;
-            border-radius: 12px;
-            font-size: 14px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            transition: transform 0.2s ease;
-        }
-        ol li:hover {
-            transform: translateX(5px);
-        }
-        ol li::before {
-            content: counter(custom-counter);
-            background: #764ba2;
-            color: white;
-            font-weight: 600;
-            font-size: 12px;
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-shrink: 0;
-        }
-        footer {
-            text-align: center;
-            font-size: 13px;
-            color: #718096;
-            margin-top: 10px;
-        }
-    </style>
-</head>
-<body>
-
-    <div class="container">
-        <header>
-            <h1>Ruthi's ICT Project Showcase</h1>
-            <p>Aesthetic Tables & Lists Design in HTML & CSS</p>
-        </header>
-
-        <!-- Table Section -->
-        <div class="card">
-            <h2>📊 Study & Skill Progress Table</h2>
-            <div class="table-wrapper">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Subject / Topic</th>
-                            <th>Category</th>
-                            <th>Tools Used</th>
-                            <th>Status</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>HTML5 Structure</td>
-                            <td>Web Design</td>
-                            <td>Notepad / VS Code</td>
-                            <td><span class="badge badge-done">Completed</span></td>
-                        </tr>
-                        <tr>
-                            <td>CSS3 Styling & Flexbox</td>
-                            <td>UI Design</td>
-                            <td>Google Fonts, CSS</td>
-                            <td><span class="badge badge-done">Completed</span></td>
-                        </tr>
-                        <tr>
-                            <td>GitHub Pages Hosting</td>
-                            <td>Deployment</td>
-                            <td>GitHub Web</td>
-                            <td><span class="badge badge-progress">In Progress</span></td>
-                        </tr>
-                        <tr>
-                            <td>JavaScript Basics</td>
-                            <td>Programming</td>
-                            <td>Browser Console</td>
-                            <td><span class="badge badge-progress">Upcoming</span></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- Lists Section -->
-        <div class="lists-grid">
-            <!-- Unordered List -->
-            <div class="card">
-                <h2>✨ Favorite Tech & Hobbies</h2>
-                <ul>
-                    <li>Minimalist Web & UI Design</li>
-                    <li>Exploring Aesthetic Photography</li>
-                    <li>Learning Modern Coding</li>
-                    <li>Digital Art & Illustration</li>
-                </ul>
-            </div>
-
-            <!-- Ordered List -->
-            <div class="card">
-                <h2>🚀 Steps to Build a Website</h2>
-                <ol>
-                    <li>Plan the layout and theme</li>
-                    <li>Write clean HTML & CSS code</li>
-                    <li>Test locally in the browser</li>
-                    <li>Publish live via GitHub Pages</li>
-                </ol>
-            </div>
-        </div>
-
-        <footer>
-            <p>© 2026 | Designed with 🤍 by Ruthi</p>
-        </footer>
-    </div>
-
-</body>
-</html>
+        .info-list li {
+            padding: 6px 0;
